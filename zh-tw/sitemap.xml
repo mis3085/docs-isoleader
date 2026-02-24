@@ -3,7 +3,152 @@
   xmlns:xhtml="http://www.w3.org/1999/xhtml">
 
   <url>
-    <loc>https://smp.isoleader.com.tw/zh-tw/iso-training-courses/</loc>
+    <loc>https://smp.isoleader.com.tw/zh-tw/industry-news-14/esg-sdgs-15/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://smp.isoleader.com.tw/zh-tw/applications-16/listed-companies-application-27/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://smp.isoleader.com.tw/zh-tw/consulting-services-5/sustainable-esg-28/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://smp.isoleader.com.tw/zh-tw/consulting-services-5/business-management-operational-optimization-34/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://smp.isoleader.com.tw/zh-tw/brand-story/partners/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://smp.isoleader.com.tw/zh-tw/consulting-services-5/support-software-35/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://smp.isoleader.com.tw/zh-tw/industry-news-14/success-stories-11/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://smp.isoleader.com.tw/zh-tw/applications-16/bicycle-application-24/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://smp.isoleader.com.tw/zh-tw/applications-16/automotive-application-17/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://smp.isoleader.com.tw/zh-tw/consulting-services-5/automotive-standards-12/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://smp.isoleader.com.tw/zh-tw/consulting-services-5/supply-chain-security-anti-terrorism-31/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://smp.isoleader.com.tw/zh-tw/consulting-services-5/service-audits-mystery-shopping-32/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://smp.isoleader.com.tw/zh-tw/consulting-services-5/corporate-social-responsibility-10/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://smp.isoleader.com.tw/zh-tw/applications-16/metal-plastic-chemical-application-23/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://smp.isoleader.com.tw/zh-tw/brand-story/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://smp.isoleader.com.tw/zh-tw/consulting-services-5/quality-management-7/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://smp.isoleader.com.tw/zh-tw/consulting-services-5/food-safety-30/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://smp.isoleader.com.tw/zh-tw/applications-16/food-application-20/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://smp.isoleader.com.tw/zh-tw/applications-16/textiles-leisure-application-22/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://smp.isoleader.com.tw/zh-tw/industry-news-14/faq-10/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://smp.isoleader.com.tw/zh-tw/industry-news-14/recommended-reading-6/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://smp.isoleader.com.tw/zh-tw/industry-news-14/training-development-7/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://smp.isoleader.com.tw/zh-tw/industry-news-14/revision-news-13/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://smp.isoleader.com.tw/zh-tw/industry-news-14/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://smp.isoleader.com.tw/zh-tw/brand-story/management-teams/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://smp.isoleader.com.tw/zh-tw/consulting-services-5/information-security-29/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://smp.isoleader.com.tw/zh-tw/applications-16/agriculture-application-26/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://smp.isoleader.com.tw/zh-tw/applications-16/electronics-technology-application-21/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://smp.isoleader.com.tw/zh-tw/consulting-services-5/laboratory-technical-certification-33/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://smp.isoleader.com.tw/zh-tw/consulting-services-5/</loc>
     <changefreq>daily</changefreq>
     <priority>0.5</priority>
   </url>
@@ -13,67 +158,17 @@
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://smp.isoleader.com.tw/zh-tw/73/227883/</loc>
+    <loc>https://smp.isoleader.com.tw/zh-tw/brand-story/history/</loc>
     <changefreq>daily</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://smp.isoleader.com.tw/zh-tw/73/77/</loc>
+    <loc>https://smp.isoleader.com.tw/zh-tw/applications-16/</loc>
     <changefreq>daily</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://smp.isoleader.com.tw/zh-tw/73/222137/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>https://smp.isoleader.com.tw/zh-tw/73/226764/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>https://smp.isoleader.com.tw/zh-tw/iso-training-courses/iso-coaching-performance/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>https://smp.isoleader.com.tw/zh-tw/73/222727/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>https://smp.isoleader.com.tw/zh-tw/73/104/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>https://smp.isoleader.com.tw/zh-tw/73/75/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>https://smp.isoleader.com.tw/zh-tw/73/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>https://smp.isoleader.com.tw/zh-tw/73/74/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>https://smp.isoleader.com.tw/zh-tw/iso-news/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>https://smp.isoleader.com.tw/zh-tw/73/78/</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>https://smp.isoleader.com.tw/zh-tw/73/157/</loc>
+    <loc>https://smp.isoleader.com.tw/zh-tw/consulting-services-5/environmental-protection-11/</loc>
     <changefreq>daily</changefreq>
     <priority>0.5</priority>
   </url>
@@ -83,12 +178,12 @@
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://smp.isoleader.com.tw/zh-tw/73/76/</loc>
+    <loc>https://smp.isoleader.com.tw/zh-tw/applications-16/medical-cosmetics-application-19/</loc>
     <changefreq>daily</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://smp.isoleader.com.tw/zh-tw/aboutus/</loc>
+    <loc>https://smp.isoleader.com.tw/zh-tw/applications-16/tourism-finance-service-application-25/</loc>
     <changefreq>daily</changefreq>
     <priority>0.5</priority>
   </url>
